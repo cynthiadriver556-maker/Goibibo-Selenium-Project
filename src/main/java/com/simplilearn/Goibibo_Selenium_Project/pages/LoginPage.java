@@ -19,9 +19,6 @@ public class LoginPage extends BasePage{
 	@FindBy(tagName="button")                     // locator for login button
 	public WebElement login_button;
 	
-	@FindBy(xpath="//p[@class='oxd-text oxd-text--p oxd-alert-content-text']")    // locator for invalid login error message
-	public WebElement login_invalid_credentials_label;
-	
 	
 	public LoginPage(WebDriver driver) {
 		super(driver);
